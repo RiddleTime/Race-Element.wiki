@@ -3,7 +3,7 @@
 The Liveries tab provides functionality to view liveries for Assetto Corsa Competizione. These liveries consist of a json file and a folder where the actual decals and sponsors are located.
 
 ## Browsing liveries
-By right clicking a livery options appear to open the json file of the livery and the custom skin directory of that livery. This should give you easy access to the correct folder when for example creating a livery and you want to open up the files inside.
+By right clicking a livery, options appear to open the json file of the livery and the custom skin directory of that livery. This should give you easy access to the correct folder when for example creating a livery and you want to open up the files inside.
 
 ## Importing liveries
 Supported archives: .rar, .7z and .zip
