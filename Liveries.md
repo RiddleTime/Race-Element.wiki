@@ -14,5 +14,5 @@ A single livery can be exported by right clicking the livery and clicking "Save 
 Skin packs can be created by right clicking the Teams or separate Liveries and clicking Add to Skin Pack.
 
 ## Generating DDS(DirectDraw Surface) files
-The Liveries tool allows you to generate the DDS files which the game uses in the showroom and in the 
-When the selected skin contains for example a sponsors.png, but no sponsors_0.dds and sponsors_1.dds, a button will appear in the display panel to generate the files. This might take a while and takes use of your GPU.
+The Liveries tool allows you to generate the DDS files which the game uses in the showroom and in the races.
+There is a button to generate them in bulk or when the selected skin contains for example a sponsors.png, but no sponsors_0.dds and sponsors_1.dds, a button will appear in the display panel to generate the files. This might take a while and takes use of your GPU.
