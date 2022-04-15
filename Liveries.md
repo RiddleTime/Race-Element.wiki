@@ -4,6 +4,7 @@ The Liveries tab provides functionality to view liveries for Assetto Corsa Compe
 
 ## Browsing liveries
 By right clicking a livery, options appear to open the json file of the livery and the custom skin directory of that livery. This should give you easy access to the correct folder when for example creating a livery and you want to open up the files inside.
+You can also Delete the livery files, this is permanent so be warned!
 
 ## Importing liveries
 Supported archives: .rar, .7z and .zip.
