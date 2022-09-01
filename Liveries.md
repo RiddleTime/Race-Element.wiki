@@ -14,6 +14,9 @@ The importer will scan the archive for the livery json files and according to th
 A single livery can be exported by right clicking the livery and clicking "Save Skin as zip archive".
 Skin packs can be created by right clicking the Teams or separate Liveries and clicking Add to Skin Pack.
 
+## Tagging Liveries
+Liveries once imported can be tagged with a so called Tag. Tags can also be exported by right clicking them.
+
 ## Generating DDS(DirectDraw Surface) files
 The Liveries tool allows you to generate the DDS files which the game uses in the showroom and in the races.
 There is a button to generate them in bulk or when the selected skin contains for example a sponsors.png, but no sponsors_0.dds and sponsors_1.dds, a button will appear in the display panel to generate the files. This might take a while and takes use of your GPU.
