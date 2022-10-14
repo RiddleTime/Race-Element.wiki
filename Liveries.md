@@ -10,6 +10,8 @@ You can also Delete the livery files, this is permanent so be warned!
 Supported archives: .rar, .7z and .zip.
 The importer will scan the archive for the livery json files and according to these files will look for the custom skins folders.
 
+Once a list appears of succesfully imported liveries you can set a tag for liveries by highlighting them.
+
 ## Exporting liveries
 A single livery can be exported by right clicking the livery and clicking "Save Skin as zip archive".
 Skin packs can be created by right clicking the Teams or separate Liveries and clicking Add to Skin Pack.
